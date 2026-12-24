@@ -1,0 +1,474 @@
+{
+  "schemaVersion": 1,
+  "maxWordsPerPack": 5000,
+  "totalPacks": 58,
+  "totalGzipBytes": 1539296,
+  "source": "https://github.com/hermitdave/FrequencyWords",
+  "license": "MIT",
+  "packs": [
+    {
+      "code": "af",
+      "file": "dict_af.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 49874,
+      "gzipBytes": 22590
+    },
+    {
+      "code": "ar",
+      "file": "dict_ar.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 78925,
+      "gzipBytes": 31472
+    },
+    {
+      "code": "bg",
+      "file": "dict_bg.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 94031,
+      "gzipBytes": 33637
+    },
+    {
+      "code": "bn",
+      "file": "dict_bn.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 99521,
+      "gzipBytes": 28482
+    },
+    {
+      "code": "bs",
+      "file": "dict_bs.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 61134,
+      "gzipBytes": 28041
+    },
+    {
+      "code": "ca",
+      "file": "dict_ca.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 54740,
+      "gzipBytes": 24815
+    },
+    {
+      "code": "cs",
+      "file": "dict_cs.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 65638,
+      "gzipBytes": 31430
+    },
+    {
+      "code": "da",
+      "file": "dict_da.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 60983,
+      "gzipBytes": 28100
+    },
+    {
+      "code": "de",
+      "file": "dict_de.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 64756,
+      "gzipBytes": 30170
+    },
+    {
+      "code": "el",
+      "file": "dict_el.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 97118,
+      "gzipBytes": 35895
+    },
+    {
+      "code": "en",
+      "file": "dict_en.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 64021,
+      "gzipBytes": 31597
+    },
+    {
+      "code": "eo",
+      "file": "dict_eo.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 51154,
+      "gzipBytes": 21963
+    },
+    {
+      "code": "es",
+      "file": "dict_es.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 66886,
+      "gzipBytes": 31824
+    },
+    {
+      "code": "et",
+      "file": "dict_et.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 62042,
+      "gzipBytes": 28141
+    },
+    {
+      "code": "eu",
+      "file": "dict_eu.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 57877,
+      "gzipBytes": 24759
+    },
+    {
+      "code": "fa",
+      "file": "dict_fa.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 75122,
+      "gzipBytes": 29252
+    },
+    {
+      "code": "fi",
+      "file": "dict_fi.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 67169,
+      "gzipBytes": 30289
+    },
+    {
+      "code": "fr",
+      "file": "dict_fr.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 65723,
+      "gzipBytes": 31178
+    },
+    {
+      "code": "gl",
+      "file": "dict_gl.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 54412,
+      "gzipBytes": 24003
+    },
+    {
+      "code": "he",
+      "file": "dict_he.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 76835,
+      "gzipBytes": 30056
+    },
+    {
+      "code": "hi",
+      "file": "dict_hi.txt.gz",
+      "format": "mapping_3col",
+      "words": 145,
+      "rawBytes": 3388,
+      "gzipBytes": 1359
+    },
+    {
+      "code": "hr",
+      "file": "dict_hr.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 62729,
+      "gzipBytes": 29511
+    },
+    {
+      "code": "hu",
+      "file": "dict_hu.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 67451,
+      "gzipBytes": 31541
+    },
+    {
+      "code": "hy",
+      "file": "dict_hy.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 81564,
+      "gzipBytes": 23898
+    },
+    {
+      "code": "id",
+      "file": "dict_id.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 63661,
+      "gzipBytes": 29200
+    },
+    {
+      "code": "is",
+      "file": "dict_is.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 57588,
+      "gzipBytes": 25542
+    },
+    {
+      "code": "it",
+      "file": "dict_it.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 65464,
+      "gzipBytes": 30561
+    },
+    {
+      "code": "ja",
+      "file": "dict_ja.txt.gz",
+      "format": "mapping_3col",
+      "words": 107,
+      "rawBytes": 2806,
+      "gzipBytes": 1157
+    },
+    {
+      "code": "ka",
+      "file": "dict_ka.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 106306,
+      "gzipBytes": 26843
+    },
+    {
+      "code": "kk",
+      "file": "dict_kk.txt.gz",
+      "format": "frequency_2col",
+      "words": 4672,
+      "rawBytes": 80673,
+      "gzipBytes": 22870
+    },
+    {
+      "code": "ko",
+      "file": "dict_ko.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 66324,
+      "gzipBytes": 27747
+    },
+    {
+      "code": "lt",
+      "file": "dict_lt.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 61013,
+      "gzipBytes": 25955
+    },
+    {
+      "code": "lv",
+      "file": "dict_lv.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 57097,
+      "gzipBytes": 24414
+    },
+    {
+      "code": "mk",
+      "file": "dict_mk.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 88553,
+      "gzipBytes": 29495
+    },
+    {
+      "code": "ml",
+      "file": "dict_ml.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 129904,
+      "gzipBytes": 29751
+    },
+    {
+      "code": "ms",
+      "file": "dict_ms.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 59284,
+      "gzipBytes": 26583
+    },
+    {
+      "code": "nl",
+      "file": "dict_nl.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 64245,
+      "gzipBytes": 30912
+    },
+    {
+      "code": "no",
+      "file": "dict_no.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 58632,
+      "gzipBytes": 26961
+    },
+    {
+      "code": "pl",
+      "file": "dict_pl.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 67606,
+      "gzipBytes": 31558
+    },
+    {
+      "code": "pt",
+      "file": "dict_pt.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 65321,
+      "gzipBytes": 30938
+    },
+    {
+      "code": "ro",
+      "file": "dict_ro.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 65040,
+      "gzipBytes": 31078
+    },
+    {
+      "code": "ru",
+      "file": "dict_ru.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 94785,
+      "gzipBytes": 33912
+    },
+    {
+      "code": "si",
+      "file": "dict_si.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 53430,
+      "gzipBytes": 22935
+    },
+    {
+      "code": "sk",
+      "file": "dict_sk.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 62511,
+      "gzipBytes": 28874
+    },
+    {
+      "code": "sl",
+      "file": "dict_sl.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 62314,
+      "gzipBytes": 28564
+    },
+    {
+      "code": "sq",
+      "file": "dict_sq.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 57314,
+      "gzipBytes": 25076
+    },
+    {
+      "code": "sr",
+      "file": "dict_sr.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 63168,
+      "gzipBytes": 30190
+    },
+    {
+      "code": "sv",
+      "file": "dict_sv.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 61964,
+      "gzipBytes": 28925
+    },
+    {
+      "code": "ta",
+      "file": "dict_ta.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 126211,
+      "gzipBytes": 28165
+    },
+    {
+      "code": "te",
+      "file": "dict_te.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 115067,
+      "gzipBytes": 29611
+    },
+    {
+      "code": "th",
+      "file": "dict_th.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 121508,
+      "gzipBytes": 33471
+    },
+    {
+      "code": "tl",
+      "file": "dict_tl.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 50930,
+      "gzipBytes": 22328
+    },
+    {
+      "code": "tr",
+      "file": "dict_tr.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 68338,
+      "gzipBytes": 31432
+    },
+    {
+      "code": "uk",
+      "file": "dict_uk.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 82716,
+      "gzipBytes": 28834
+    },
+    {
+      "code": "ur",
+      "file": "dict_ur.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 62121,
+      "gzipBytes": 23272
+    },
+    {
+      "code": "vi",
+      "file": "dict_vi.txt.gz",
+      "format": "frequency_2col",
+      "words": 5000,
+      "rawBytes": 52336,
+      "gzipBytes": 25567
+    },
+    {
+      "code": "zh-cn",
+      "file": "dict_zh-cn.txt.gz",
+      "format": "mapping_3col",
+      "words": 136,
+      "rawBytes": 2215,
+      "gzipBytes": 1287
+    },
+    {
+      "code": "zh-tw",
+      "file": "dict_zh-tw.txt.gz",
+      "format": "mapping_3col",
+      "words": 136,
+      "rawBytes": 2213,
+      "gzipBytes": 1285
+    }
+  ]
+}
