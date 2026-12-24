@@ -1,10 +1,12 @@
 {
-  "schemaVersion": 1,
-  "maxWordsPerPack": 5000,
-  "totalPacks": 58,
-  "totalGzipBytes": 1539296,
-  "source": "https://github.com/hermitdave/FrequencyWords",
-  "license": "MIT",
+  "schemaVersion": 2,
+  "totalPacks": 140,
+  "totalGzipBytes": 2181372,
+  "sources": [
+    "https://github.com/hermitdave/FrequencyWords (MIT)",
+    "Wikimedia Wikipedia & Incubator (CC-BY-SA 4.0)",
+    "Localized app UI vocabulary"
+  ],
   "packs": [
     {
       "code": "af",
@@ -15,6 +17,15 @@
       "gzipBytes": 22590
     },
     {
+      "code": "am",
+      "file": "dict_am.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_am+app_strings_xml",
+      "words": 1052,
+      "rawBytes": 15812,
+      "gzipBytes": 5481
+    },
+    {
       "code": "ar",
       "file": "dict_ar.txt.gz",
       "format": "frequency_2col",
@@ -23,12 +34,66 @@
       "gzipBytes": 31472
     },
     {
+      "code": "as",
+      "file": "dict_as.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_as+app_strings_xml",
+      "words": 1249,
+      "rawBytes": 26064,
+      "gzipBytes": 6939
+    },
+    {
+      "code": "ay",
+      "file": "dict_ay.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_ay+app_strings_xml",
+      "words": 2377,
+      "rawBytes": 25345,
+      "gzipBytes": 10652
+    },
+    {
+      "code": "az",
+      "file": "dict_az.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_az+app_strings_xml",
+      "words": 2254,
+      "rawBytes": 26747,
+      "gzipBytes": 11070
+    },
+    {
+      "code": "be",
+      "file": "dict_be.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_be+app_strings_xml",
+      "words": 2176,
+      "rawBytes": 36003,
+      "gzipBytes": 11624
+    },
+    {
       "code": "bg",
       "file": "dict_bg.txt.gz",
       "format": "frequency_2col",
       "words": 5000,
       "rawBytes": 94031,
       "gzipBytes": 33637
+    },
+    {
+      "code": "bho",
+      "file": "dict_bho.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_bh+app_strings_xml",
+      "words": 1133,
+      "rawBytes": 21782,
+      "gzipBytes": 6037
+    },
+    {
+      "code": "bm",
+      "file": "dict_bm.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_bm+app_strings_xml",
+      "words": 1955,
+      "rawBytes": 22577,
+      "gzipBytes": 9333
     },
     {
       "code": "bn",
@@ -55,12 +120,48 @@
       "gzipBytes": 24815
     },
     {
+      "code": "ceb",
+      "file": "dict_ceb.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_ceb+app_strings_xml",
+      "words": 1223,
+      "rawBytes": 11760,
+      "gzipBytes": 5754
+    },
+    {
+      "code": "ckb",
+      "file": "dict_ckb.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_ckb+app_strings_xml",
+      "words": 1372,
+      "rawBytes": 21006,
+      "gzipBytes": 6453
+    },
+    {
+      "code": "co",
+      "file": "dict_co.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_co+app_strings_xml",
+      "words": 1339,
+      "rawBytes": 13597,
+      "gzipBytes": 6329
+    },
+    {
       "code": "cs",
       "file": "dict_cs.txt.gz",
       "format": "frequency_2col",
       "words": 5000,
       "rawBytes": 65638,
       "gzipBytes": 31430
+    },
+    {
+      "code": "cy",
+      "file": "dict_cy.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_cy+app_strings_xml",
+      "words": 1972,
+      "rawBytes": 19182,
+      "gzipBytes": 8508
     },
     {
       "code": "da",
@@ -79,6 +180,33 @@
       "gzipBytes": 30170
     },
     {
+      "code": "doi",
+      "file": "dict_doi.txt.gz",
+      "format": "frequency_2col",
+      "source": "app_strings_xml",
+      "words": 613,
+      "rawBytes": 11621,
+      "gzipBytes": 3317
+    },
+    {
+      "code": "dv",
+      "file": "dict_dv.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_dv+app_strings_xml",
+      "words": 2271,
+      "rawBytes": 44321,
+      "gzipBytes": 12303
+    },
+    {
+      "code": "ee",
+      "file": "dict_ee.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_ee+app_strings_xml",
+      "words": 2721,
+      "rawBytes": 29034,
+      "gzipBytes": 12276
+    },
+    {
       "code": "el",
       "file": "dict_el.txt.gz",
       "format": "frequency_2col",
@@ -92,7 +220,7 @@
       "format": "frequency_2col",
       "words": 5000,
       "rawBytes": 64021,
-      "gzipBytes": 31597
+      "gzipBytes": 31931
     },
     {
       "code": "eo",
@@ -108,7 +236,7 @@
       "format": "frequency_2col",
       "words": 5000,
       "rawBytes": 66886,
-      "gzipBytes": 31824
+      "gzipBytes": 31973
     },
     {
       "code": "et",
@@ -143,12 +271,57 @@
       "gzipBytes": 30289
     },
     {
+      "code": "fil",
+      "file": "dict_fil.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_tl+app_strings_xml",
+      "words": 973,
+      "rawBytes": 10618,
+      "gzipBytes": 4891
+    },
+    {
+      "code": "fj",
+      "file": "dict_fj.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_fj+app_strings_xml",
+      "words": 1716,
+      "rawBytes": 16847,
+      "gzipBytes": 7582
+    },
+    {
       "code": "fr",
       "file": "dict_fr.txt.gz",
       "format": "frequency_2col",
       "words": 5000,
       "rawBytes": 65723,
-      "gzipBytes": 31178
+      "gzipBytes": 31340
+    },
+    {
+      "code": "fy",
+      "file": "dict_fy.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_fy+app_strings_xml",
+      "words": 1047,
+      "rawBytes": 12141,
+      "gzipBytes": 5301
+    },
+    {
+      "code": "ga",
+      "file": "dict_ga.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_ga+app_strings_xml",
+      "words": 1051,
+      "rawBytes": 11504,
+      "gzipBytes": 5024
+    },
+    {
+      "code": "gd",
+      "file": "dict_gd.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_gd+app_strings_xml",
+      "words": 905,
+      "rawBytes": 9492,
+      "gzipBytes": 4516
     },
     {
       "code": "gl",
@@ -157,6 +330,42 @@
       "words": 5000,
       "rawBytes": 54412,
       "gzipBytes": 24003
+    },
+    {
+      "code": "gn",
+      "file": "dict_gn.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_gn+app_strings_xml",
+      "words": 1526,
+      "rawBytes": 17645,
+      "gzipBytes": 7345
+    },
+    {
+      "code": "gu",
+      "file": "dict_gu.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_gu+app_strings_xml",
+      "words": 2426,
+      "rawBytes": 49421,
+      "gzipBytes": 12251
+    },
+    {
+      "code": "ha",
+      "file": "dict_ha.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_ha+app_strings_xml",
+      "words": 2265,
+      "rawBytes": 21059,
+      "gzipBytes": 10022
+    },
+    {
+      "code": "haw",
+      "file": "dict_haw.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_haw+app_strings_xml",
+      "words": 2253,
+      "rawBytes": 24831,
+      "gzipBytes": 10326
     },
     {
       "code": "he",
@@ -175,12 +384,30 @@
       "gzipBytes": 1359
     },
     {
+      "code": "hmn",
+      "file": "dict_hmn.txt.gz",
+      "format": "frequency_2col",
+      "source": "app_strings_xml",
+      "words": 386,
+      "rawBytes": 3007,
+      "gzipBytes": 1418
+    },
+    {
       "code": "hr",
       "file": "dict_hr.txt.gz",
       "format": "frequency_2col",
       "words": 5000,
       "rawBytes": 62729,
       "gzipBytes": 29511
+    },
+    {
+      "code": "ht",
+      "file": "dict_ht.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_ht+wikimedia_incubator+app_strings_xml",
+      "words": 743,
+      "rawBytes": 6557,
+      "gzipBytes": 3294
     },
     {
       "code": "hu",
@@ -204,7 +431,25 @@
       "format": "frequency_2col",
       "words": 5000,
       "rawBytes": 63661,
-      "gzipBytes": 29200
+      "gzipBytes": 29469
+    },
+    {
+      "code": "ig",
+      "file": "dict_ig.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_ig+app_strings_xml",
+      "words": 1576,
+      "rawBytes": 15367,
+      "gzipBytes": 7380
+    },
+    {
+      "code": "ilo",
+      "file": "dict_ilo.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_ilo+app_strings_xml",
+      "words": 815,
+      "rawBytes": 8485,
+      "gzipBytes": 4058
     },
     {
       "code": "is",
@@ -220,7 +465,16 @@
       "format": "frequency_2col",
       "words": 5000,
       "rawBytes": 65464,
-      "gzipBytes": 30561
+      "gzipBytes": 30644
+    },
+    {
+      "code": "iu",
+      "file": "dict_iu.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_iu+app_strings_xml",
+      "words": 1557,
+      "rawBytes": 32244,
+      "gzipBytes": 9364
     },
     {
       "code": "ja",
@@ -229,6 +483,15 @@
       "words": 107,
       "rawBytes": 2806,
       "gzipBytes": 1157
+    },
+    {
+      "code": "jv",
+      "file": "dict_jv.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_jv+app_strings_xml",
+      "words": 849,
+      "rawBytes": 8973,
+      "gzipBytes": 4083
     },
     {
       "code": "ka",
@@ -247,12 +510,102 @@
       "gzipBytes": 22870
     },
     {
+      "code": "km",
+      "file": "dict_km.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_km+app_strings_xml",
+      "words": 2213,
+      "rawBytes": 69544,
+      "gzipBytes": 16233
+    },
+    {
+      "code": "kn",
+      "file": "dict_kn.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_kn+app_strings_xml",
+      "words": 1638,
+      "rawBytes": 42050,
+      "gzipBytes": 9552
+    },
+    {
       "code": "ko",
       "file": "dict_ko.txt.gz",
       "format": "frequency_2col",
       "words": 5000,
       "rawBytes": 66324,
-      "gzipBytes": 27747
+      "gzipBytes": 27636
+    },
+    {
+      "code": "kri",
+      "file": "dict_kri.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikimedia_incubator+app_strings_xml",
+      "words": 545,
+      "rawBytes": 4675,
+      "gzipBytes": 2422
+    },
+    {
+      "code": "ku",
+      "file": "dict_ku.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_ku+app_strings_xml",
+      "words": 791,
+      "rawBytes": 9144,
+      "gzipBytes": 3913
+    },
+    {
+      "code": "ky",
+      "file": "dict_ky.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_ky+app_strings_xml",
+      "words": 1700,
+      "rawBytes": 28666,
+      "gzipBytes": 9275
+    },
+    {
+      "code": "la",
+      "file": "dict_la.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_la+app_strings_xml",
+      "words": 955,
+      "rawBytes": 10570,
+      "gzipBytes": 4352
+    },
+    {
+      "code": "lb",
+      "file": "dict_lb.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_lb+app_strings_xml",
+      "words": 838,
+      "rawBytes": 10681,
+      "gzipBytes": 4457
+    },
+    {
+      "code": "lg",
+      "file": "dict_lg.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_lg+app_strings_xml",
+      "words": 2799,
+      "rawBytes": 31408,
+      "gzipBytes": 12587
+    },
+    {
+      "code": "ln",
+      "file": "dict_ln.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_ln+app_strings_xml",
+      "words": 2014,
+      "rawBytes": 19742,
+      "gzipBytes": 8911
+    },
+    {
+      "code": "lo",
+      "file": "dict_lo.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_lo+app_strings_xml",
+      "words": 2387,
+      "rawBytes": 73042,
+      "gzipBytes": 16905
     },
     {
       "code": "lt",
@@ -263,12 +616,48 @@
       "gzipBytes": 25955
     },
     {
+      "code": "lus",
+      "file": "dict_lus.txt.gz",
+      "format": "frequency_2col",
+      "source": "app_strings_xml",
+      "words": 544,
+      "rawBytes": 4946,
+      "gzipBytes": 2233
+    },
+    {
       "code": "lv",
       "file": "dict_lv.txt.gz",
       "format": "frequency_2col",
       "words": 5000,
       "rawBytes": 57097,
       "gzipBytes": 24414
+    },
+    {
+      "code": "mai",
+      "file": "dict_mai.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_mai+app_strings_xml",
+      "words": 2525,
+      "rawBytes": 53355,
+      "gzipBytes": 12876
+    },
+    {
+      "code": "mg",
+      "file": "dict_mg.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_mg+app_strings_xml",
+      "words": 1466,
+      "rawBytes": 14619,
+      "gzipBytes": 6349
+    },
+    {
+      "code": "mi",
+      "file": "dict_mi.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_mi+app_strings_xml",
+      "words": 905,
+      "rawBytes": 9684,
+      "gzipBytes": 4126
     },
     {
       "code": "mk",
@@ -287,12 +676,66 @@
       "gzipBytes": 29751
     },
     {
+      "code": "mn",
+      "file": "dict_mn.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_mn+app_strings_xml",
+      "words": 1535,
+      "rawBytes": 24047,
+      "gzipBytes": 8313
+    },
+    {
+      "code": "mr",
+      "file": "dict_mr.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_mr+app_strings_xml",
+      "words": 1866,
+      "rawBytes": 41177,
+      "gzipBytes": 10072
+    },
+    {
       "code": "ms",
       "file": "dict_ms.txt.gz",
       "format": "frequency_2col",
       "words": 5000,
       "rawBytes": 59284,
       "gzipBytes": 26583
+    },
+    {
+      "code": "mt",
+      "file": "dict_mt.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_mt+app_strings_xml",
+      "words": 2915,
+      "rawBytes": 33137,
+      "gzipBytes": 14150
+    },
+    {
+      "code": "mww",
+      "file": "dict_mww.txt.gz",
+      "format": "frequency_2col",
+      "source": "app_strings_xml",
+      "words": 387,
+      "rawBytes": 3429,
+      "gzipBytes": 1480
+    },
+    {
+      "code": "my",
+      "file": "dict_my.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_my+app_strings_xml",
+      "words": 1889,
+      "rawBytes": 42095,
+      "gzipBytes": 11742
+    },
+    {
+      "code": "ne",
+      "file": "dict_ne.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_ne+app_strings_xml",
+      "words": 2350,
+      "rawBytes": 54429,
+      "gzipBytes": 12427
     },
     {
       "code": "nl",
@@ -311,6 +754,60 @@
       "gzipBytes": 26961
     },
     {
+      "code": "nso",
+      "file": "dict_nso.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_nso+wikimedia_incubator+app_strings_xml",
+      "words": 769,
+      "rawBytes": 7699,
+      "gzipBytes": 3508
+    },
+    {
+      "code": "ny",
+      "file": "dict_ny.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_ny+app_strings_xml",
+      "words": 2669,
+      "rawBytes": 29792,
+      "gzipBytes": 12312
+    },
+    {
+      "code": "om",
+      "file": "dict_om.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_om+app_strings_xml",
+      "words": 2410,
+      "rawBytes": 28509,
+      "gzipBytes": 11182
+    },
+    {
+      "code": "or",
+      "file": "dict_or.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_or+app_strings_xml",
+      "words": 1085,
+      "rawBytes": 23757,
+      "gzipBytes": 6189
+    },
+    {
+      "code": "otq",
+      "file": "dict_otq.txt.gz",
+      "format": "frequency_2col",
+      "source": "app_strings_xml",
+      "words": 448,
+      "rawBytes": 4641,
+      "gzipBytes": 2147
+    },
+    {
+      "code": "pa",
+      "file": "dict_pa.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_pa+app_strings_xml",
+      "words": 1313,
+      "rawBytes": 25071,
+      "gzipBytes": 7021
+    },
+    {
       "code": "pl",
       "file": "dict_pl.txt.gz",
       "format": "frequency_2col",
@@ -319,12 +816,39 @@
       "gzipBytes": 31558
     },
     {
+      "code": "prs",
+      "file": "dict_prs.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_fa+app_strings_xml",
+      "words": 1290,
+      "rawBytes": 15197,
+      "gzipBytes": 5664
+    },
+    {
+      "code": "ps",
+      "file": "dict_ps.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_ps+app_strings_xml",
+      "words": 1064,
+      "rawBytes": 12770,
+      "gzipBytes": 4950
+    },
+    {
       "code": "pt",
       "file": "dict_pt.txt.gz",
       "format": "frequency_2col",
       "words": 5000,
       "rawBytes": 65321,
-      "gzipBytes": 30938
+      "gzipBytes": 31160
+    },
+    {
+      "code": "qu",
+      "file": "dict_qu.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_qu+app_strings_xml",
+      "words": 906,
+      "rawBytes": 11117,
+      "gzipBytes": 4338
     },
     {
       "code": "ro",
@@ -341,6 +865,33 @@
       "words": 5000,
       "rawBytes": 94785,
       "gzipBytes": 33912
+    },
+    {
+      "code": "rw",
+      "file": "dict_rw.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_rw+app_strings_xml",
+      "words": 2999,
+      "rawBytes": 34014,
+      "gzipBytes": 13776
+    },
+    {
+      "code": "sa",
+      "file": "dict_sa.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_sa+app_strings_xml",
+      "words": 1343,
+      "rawBytes": 45798,
+      "gzipBytes": 9625
+    },
+    {
+      "code": "sd",
+      "file": "dict_sd.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_sd+app_strings_xml",
+      "words": 1030,
+      "rawBytes": 12432,
+      "gzipBytes": 4865
     },
     {
       "code": "si",
@@ -367,6 +918,33 @@
       "gzipBytes": 28564
     },
     {
+      "code": "sm",
+      "file": "dict_sm.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_sm+app_strings_xml",
+      "words": 1414,
+      "rawBytes": 13706,
+      "gzipBytes": 6277
+    },
+    {
+      "code": "sn",
+      "file": "dict_sn.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_sn+app_strings_xml",
+      "words": 2039,
+      "rawBytes": 23100,
+      "gzipBytes": 8679
+    },
+    {
+      "code": "so",
+      "file": "dict_so.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_so+app_strings_xml",
+      "words": 2114,
+      "rawBytes": 23292,
+      "gzipBytes": 9594
+    },
+    {
       "code": "sq",
       "file": "dict_sq.txt.gz",
       "format": "frequency_2col",
@@ -383,12 +961,39 @@
       "gzipBytes": 30190
     },
     {
+      "code": "st",
+      "file": "dict_st.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_st+app_strings_xml",
+      "words": 2723,
+      "rawBytes": 29306,
+      "gzipBytes": 12097
+    },
+    {
+      "code": "su",
+      "file": "dict_su.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_su+app_strings_xml",
+      "words": 1335,
+      "rawBytes": 11866,
+      "gzipBytes": 5258
+    },
+    {
       "code": "sv",
       "file": "dict_sv.txt.gz",
       "format": "frequency_2col",
       "words": 5000,
       "rawBytes": 61964,
       "gzipBytes": 28925
+    },
+    {
+      "code": "sw",
+      "file": "dict_sw.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_sw+app_strings_xml",
+      "words": 984,
+      "rawBytes": 9456,
+      "gzipBytes": 4454
     },
     {
       "code": "ta",
@@ -407,12 +1012,39 @@
       "gzipBytes": 29611
     },
     {
+      "code": "tg",
+      "file": "dict_tg.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_tg+app_strings_xml",
+      "words": 1247,
+      "rawBytes": 18045,
+      "gzipBytes": 6423
+    },
+    {
       "code": "th",
       "file": "dict_th.txt.gz",
       "format": "frequency_2col",
       "words": 5000,
       "rawBytes": 121508,
       "gzipBytes": 33471
+    },
+    {
+      "code": "ti",
+      "file": "dict_ti.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_ti+app_strings_xml",
+      "words": 1550,
+      "rawBytes": 24583,
+      "gzipBytes": 8283
+    },
+    {
+      "code": "tk",
+      "file": "dict_tk.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_tk+app_strings_xml",
+      "words": 1261,
+      "rawBytes": 13441,
+      "gzipBytes": 5510
     },
     {
       "code": "tl",
@@ -423,12 +1055,66 @@
       "gzipBytes": 22328
     },
     {
+      "code": "to",
+      "file": "dict_to.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_to+app_strings_xml",
+      "words": 1473,
+      "rawBytes": 17286,
+      "gzipBytes": 6830
+    },
+    {
       "code": "tr",
       "file": "dict_tr.txt.gz",
       "format": "frequency_2col",
       "words": 5000,
       "rawBytes": 68338,
-      "gzipBytes": 31432
+      "gzipBytes": 31707
+    },
+    {
+      "code": "ts",
+      "file": "dict_ts.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_ts+app_strings_xml",
+      "words": 2142,
+      "rawBytes": 23760,
+      "gzipBytes": 9888
+    },
+    {
+      "code": "tt",
+      "file": "dict_tt.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_tt+app_strings_xml",
+      "words": 2086,
+      "rawBytes": 31052,
+      "gzipBytes": 11849
+    },
+    {
+      "code": "tw",
+      "file": "dict_tw.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_tw+app_strings_xml",
+      "words": 2694,
+      "rawBytes": 29242,
+      "gzipBytes": 12162
+    },
+    {
+      "code": "ty",
+      "file": "dict_ty.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_ty+app_strings_xml",
+      "words": 1882,
+      "rawBytes": 18685,
+      "gzipBytes": 8583
+    },
+    {
+      "code": "ug",
+      "file": "dict_ug.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_ug+app_strings_xml",
+      "words": 1302,
+      "rawBytes": 22010,
+      "gzipBytes": 7176
     },
     {
       "code": "uk",
@@ -447,12 +1133,57 @@
       "gzipBytes": 23272
     },
     {
+      "code": "uz",
+      "file": "dict_uz.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_uz+app_strings_xml",
+      "words": 1008,
+      "rawBytes": 11546,
+      "gzipBytes": 4874
+    },
+    {
       "code": "vi",
       "file": "dict_vi.txt.gz",
       "format": "frequency_2col",
       "words": 5000,
       "rawBytes": 52336,
-      "gzipBytes": 25567
+      "gzipBytes": 25218
+    },
+    {
+      "code": "xh",
+      "file": "dict_xh.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_xh+app_strings_xml",
+      "words": 3045,
+      "rawBytes": 36477,
+      "gzipBytes": 15127
+    },
+    {
+      "code": "yi",
+      "file": "dict_yi.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_yi+app_strings_xml",
+      "words": 1140,
+      "rawBytes": 18374,
+      "gzipBytes": 5549
+    },
+    {
+      "code": "yo",
+      "file": "dict_yo.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_yo+app_strings_xml",
+      "words": 1578,
+      "rawBytes": 15970,
+      "gzipBytes": 7265
+    },
+    {
+      "code": "yua",
+      "file": "dict_yua.txt.gz",
+      "format": "frequency_2col",
+      "source": "app_strings_xml",
+      "words": 555,
+      "rawBytes": 5957,
+      "gzipBytes": 2627
     },
     {
       "code": "zh-cn",
@@ -469,6 +1200,15 @@
       "words": 136,
       "rawBytes": 2213,
       "gzipBytes": 1285
+    },
+    {
+      "code": "zu",
+      "file": "dict_zu.txt.gz",
+      "format": "frequency_2col",
+      "source": "wikipedia_zu+app_strings_xml",
+      "words": 2544,
+      "rawBytes": 26498,
+      "gzipBytes": 11654
     }
   ]
 }
